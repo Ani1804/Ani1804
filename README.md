@@ -51,5 +51,6 @@ I build machine learning and NLP solutions that turn raw data into decisions, fr
 
 ### Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-3EF0B0?style=flat&logo=googlechrome&logoColor=black)](https://claude.ai/artifact/TZJu85RFSzUpk2wbHZXw58)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/anirudh-sriram04)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:anirudhsriram18@gmail.com)
