@@ -9,7 +9,7 @@ I build machine learning and NLP solutions that turn raw data into decisions, fr
 ### About me
 
 - MSc in Data Science and Machine Learning at the **National University of Singapore**
-- B.Tech in Computer Science, SRM University 
+- B.Tech in Computer Science, SRM University (CGPA 8.90/10)
 - Industry experience as a **Data Scientist Intern** (Tata Consultancy Services), **Generative AI Engineer Intern** (Larsen & Toubro) and **AI & Data Science Intern** (Danfoss)
 - Interested in **predictive modelling, NLP, recommender systems and data analytics**
 
@@ -27,6 +27,9 @@ I build machine learning and NLP solutions that turn raw data into decisions, fr
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**NLP & generative AI**
+
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
