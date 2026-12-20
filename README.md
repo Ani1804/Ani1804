@@ -9,7 +9,7 @@ I build machine learning and NLP solutions that turn raw data into decisions, fr
 ### About me
 
 - MSc in Data Science and Machine Learning at the **National University of Singapore**
-- B.Tech in Computer Science, SRM University (CGPA 8.90/10)
+- B.Tech in Computer Science, SRM University
 - Industry experience as a **Data Scientist Intern** (Tata Consultancy Services), **Generative AI Engineer Intern** (Larsen & Toubro) and **AI & Data Science Intern** (Danfoss)
 - Interested in **predictive modelling, NLP, recommender systems and data analytics**
 
